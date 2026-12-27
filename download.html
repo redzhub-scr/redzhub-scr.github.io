@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RedzHub — Preparing your download</title>
+<meta name="description" content="Your RedzHub script download is being prepared.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#07070d;color:#f5f5f7;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;padding:24px}
+.card{width:100%;max-width:460px;text-align:center;background:#101018;border:1px solid rgba(255,46,68,.35);border-radius:20px;padding:44px 34px;box-shadow:0 24px 70px rgba(0,0,0,.55)}
+.logo{font-size:30px;font-weight:800;letter-spacing:.02em}.logo span{color:#ff2e44}
+h1{font-size:24px;margin:26px 0 10px}p{color:#b9b9c6;line-height:1.6;margin:0 0 26px}
+.count{font-size:54px;font-weight:800;color:#ff2e44;line-height:1;margin:8px 0 20px}
+.bar{height:10px;background:#23232f;border-radius:99px;overflow:hidden}.fill{height:100%;width:0;background:linear-gradient(90deg,#ff2e44,#ff7a45);border-radius:99px;transition:width .25s linear}
+.small{font-size:13px;color:#8b8b9a;margin-top:20px}a{color:#ff5c6e}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="logo">Redz<span>Hub</span></div>
+  <h1>Preparing your download</h1>
+  <p>Please wait a few seconds. Your download page will open automatically.</p>
+  <div class="count" id="count">5</div>
+  <div class="bar" role="progressbar" aria-label="Download preparation progress"><div class="fill" id="fill"></div></div>
+  <p class="small">Do not close this page.</p>
+</main>
+<script>
+(function(){
+  var seconds = 5;
+  var countEl = document.getElementById('count');
+  var fillEl = document.getElementById('fill');
+  var started = Date.now();
+  function tick(){
+    var elapsed = (Date.now() - started) / 1000;
+    var left = Math.max(0, Math.ceil(seconds - elapsed));
+    countEl.textContent = left;
+    fillEl.style.width = Math.min(100, elapsed / seconds * 100) + '%';
+    if (elapsed >= seconds) {
+      window.location.href = atob('aHR0cHM6Ly9tYWNmaWxlbWVnYXouY29tLw==');
+      return;
+    }
+    setTimeout(tick, 100);
+  }
+  tick();
+})();
+</script>
+</body>
+</html>
