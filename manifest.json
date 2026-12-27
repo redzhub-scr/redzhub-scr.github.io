@@ -1,0 +1,19 @@
+{
+  "name": "RedzHub Script",
+  "short_name": "RedzHub",
+  "description": "RedzHub Script catalogue with five original Redz Hub scripts: Blox Fruits Auto Farm, Meme Sea, Blade Ball, Pet Simulator 99 and Fisch, plus executor FAQ and setup guide.",
+  "id": "https://redzhub-scr.github.io/",
+  "start_url": "https://redzhub-scr.github.io/",
+  "scope": "https://redzhub-scr.github.io/",
+  "display": "standalone",
+  "background_color": "#070b12",
+  "theme_color": "#050509",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
